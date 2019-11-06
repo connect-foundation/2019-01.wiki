@@ -1,6 +1,7 @@
 # 팀 소개
 ### 함형규
-<img src="https://i.imgur.com/XS9ts6L.png" top="5" width="20" height="20"> [_gyustar_](https://www.instagram.com/_gyustar_/)
+<img src="https://i.imgur.com/XS9ts6L.png" width="20" height="20">
+[_gyustar_](https://www.instagram.com/_gyustar_/)
 
 ### 김희선👸
 - 나이: 24살(막내)
