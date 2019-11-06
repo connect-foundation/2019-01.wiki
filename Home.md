@@ -1,5 +1,7 @@
 # 팀 소개
 ### 함형규
+instagram: [_gyustar_](https://www.instagram.com/_gyustar_/)
+
 ### 김희선
 ### 조영도
 ### 서보현
