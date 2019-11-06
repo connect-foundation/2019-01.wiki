@@ -6,7 +6,8 @@ instagram: [_gyustar_](https://www.instagram.com/_gyustar_/)
 - 나이: 24살(막내)
 - 역할: 팀원들의 활력소 깔깔깔
  
-### 조영도
+### 유일한 커플지옥
+- 이를테면 조영도
 
 ### 우리 조의 30살
 - 이를테면 서보현
