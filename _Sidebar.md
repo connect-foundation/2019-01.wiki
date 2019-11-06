@@ -1,2 +1,5 @@
+- Home
+- Ground role
+- Project idea
 - [Scrum](https://github.com/connect-foundation/2019-01/wiki/Scrum)
     - [Week1](https://github.com/connect-foundation/2019-01/wiki/week1)
