@@ -4,8 +4,8 @@ instagram: [_gyustar_](https://www.instagram.com/_gyustar_/)
 
 ### 김희선
 - 나이: 24살(막내)
-- 역할: 팀원들의 활력소
-
+- 역할: 팀원들의 활력소 깔깔깔
+ 
 ### 조영도
 
 ### 서보현
