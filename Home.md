@@ -8,9 +8,8 @@ instagram: [_gyustar_](https://www.instagram.com/_gyustar_/)
  
 ### 조영도
 
-### 서보현
-- 나이: 30세
-- 자주쓰는 말: 이를테면은~
+### 우리 조의 30살
+- 이를테면 서보현
 
 # 프로젝트 소개
 ### 서비스 이름
