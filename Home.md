@@ -5,7 +5,7 @@ instagram: [_gyustar_](https://www.instagram.com/_gyustar_/)
 ### 김희선👸
 - 나이: 24살(막내)
 - 역할: 팀원들의 활력소 깔깔깔
-- 직업: 겅듀
+- 직업: 겅듀님
  
 ### 유일한 커플지옥
 - 이를테면 조영도
