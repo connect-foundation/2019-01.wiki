@@ -1,0 +1,3 @@
+- [Ground Rule](https://github.com/connect-foundation/2019-01/wiki/Ground-Rule)
+- [Develop Setting](https://github.com/connect-foundation/2019-01/wiki/Develop-Setting)
+- [Git Rule](https://github.com/connect-foundation/2019-01/wiki/Git-Rule)

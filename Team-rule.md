@@ -1,3 +1,0 @@
-- [Ground rule]()
-- [Develop Setting]()
-- [Git rule]()
