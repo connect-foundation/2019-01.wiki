@@ -2,4 +2,4 @@
 - [Ground rule](https://github.com/connect-foundation/2019-01/wiki/Ground-Rule)
 - [Project idea](https://github.com/connect-foundation/2019-01/wiki/project-idea)
 - [Scrum](https://github.com/connect-foundation/2019-01/wiki/Scrum)
-    - [Week1](https://github.com/connect-foundation/2019-01/wiki/week1)
+    - [Week1](https://github.com/connect-foundation/2019-01/wiki/week1-scrum)
