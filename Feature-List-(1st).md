@@ -1,2 +1,2 @@
-- 백로그 형식으로 스프레드시트에서 관리
-   - https://docs.google.com/spreadsheets/d/18CY3YpGRKkhrYciumoLg9y_toROiqRRuErP5yiPD2cw/edit?usp=sharing-  
+- [기능 목록](https://docs.google.com/spreadsheets/d/18CY3YpGRKkhrYciumoLg9y_toROiqRRuErP5yiPD2cw/edit?usp=sharing-)
+    - 백로그 형식으로 스프레드시트에서 관리
