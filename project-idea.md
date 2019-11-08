@@ -46,3 +46,6 @@
 - DB(MySQL)
 - OAuth : github 계정 연동
 - Redis
+
+## 화면기획서
+- https://docs.google.com/presentation/d/1QmQUDTEF5f33kRTbsiIAdcoNqthZ_DWOyXoHK6kARxg
