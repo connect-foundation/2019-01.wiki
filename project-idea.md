@@ -4,9 +4,9 @@
 - 사용자 집단: 실력 점검하고 싶은 개발자, 면접 준비를 재미있게 하고 싶은 개발자
 - 서비스 유형 및 목적: 교육과 엔터테인먼트를 결합한 시리어스 게임, 개발에 대한 흥미 증진과 교육
 
-<img src="http://mblogthumb1.phinf.naver.net/MjAxODAzMDdfMTMz/MDAxNTIwNDI5OTY5MzIy.OdpmINmU1TyV2tcdZkoqhh6bk3TR_4nm8Nitz590Chog.N6qZYGtduSOaXYtqDCmNneVMruGwE44g1Q1985DNGKog.JPEG.muhan92/I7Tqosodl8rKWtdsA5lmm5w82KNo.jpg?type=w800" width="500">
+                  <img src="http://mblogthumb1.phinf.naver.net/MjAxODAzMDdfMTMz/MDAxNTIwNDI5OTY5MzIy.OdpmINmU1TyV2tcdZkoqhh6bk3TR_4nm8Nitz590Chog.N6qZYGtduSOaXYtqDCmNneVMruGwE44g1Q1985DNGKog.JPEG.muhan92/I7Tqosodl8rKWtdsA5lmm5w82KNo.jpg?type=w800" width="500">
 
-[이해를 도울 이미지(큐플레이 OX 퀴즈)]
+                 [이해를 도울 이미지(큐플레이 OX 퀴즈)]
 
 ## 기획 배경 및 필요성
 - 프론트/백엔드에서 웹 소켓 프로그래밍 응용.
