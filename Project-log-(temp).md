@@ -8,3 +8,7 @@
 -  https://codesandbox.io/s/affectionate-sun-mnydz
 ### 참고
 -  https://dev.to/martyhimmel/animating-sprite-sheets-with-javascript-ag3
+
+## Planning Poker
+### 링크
+- https://play.planningpoker.com/play/game/T90zcCEPKzciw3aDGF11PXRL2kWJSodk
