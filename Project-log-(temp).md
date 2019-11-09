@@ -10,6 +10,6 @@
 -  https://dev.to/martyhimmel/animating-sprite-sheets-with-javascript-ag3
 -  https://codeday.me/ko/qa/20190322/58162.html
 
-## CI
+## CI / CD
 ### 정리중
 -  https://hackmd.io/x_h9yX1MRf2DNsiY6j5nug
