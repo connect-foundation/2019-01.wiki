@@ -8,6 +8,7 @@
 -  https://codesandbox.io/s/affectionate-sun-mnydz
 ### 참고
 -  https://dev.to/martyhimmel/animating-sprite-sheets-with-javascript-ag3
+-  https://codeday.me/ko/qa/20190322/58162.html
 
 ## CI
 ### 정리중
