@@ -10,6 +10,11 @@
 -  https://dev.to/martyhimmel/animating-sprite-sheets-with-javascript-ag3
 -  https://codeday.me/ko/qa/20190322/58162.html
 
+## 배경 타일셋
+### 참고
+-  [school]https://www.deviantart.com/alilali/art/School-B-tileset-RPGmaker-MV-736690294
+  -  미끄럼틀, 철봉
+
 ## CI / CD
 ### 정리중
 -  https://hackmd.io/x_h9yX1MRf2DNsiY6j5nug
