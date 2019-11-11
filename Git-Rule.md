@@ -50,7 +50,7 @@
 
     --- 혹은
 
-    move(directory): util directory to javascripts directory
+    move(directory): 유틸 폴더를 javascripts 폴더로 이동
 
     유틸 폴더를 javascripts 폴더로 하위 이동
     ```
