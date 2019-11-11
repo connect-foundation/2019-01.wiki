@@ -1,1 +1,1 @@
-- Week 1
+- [Week 1](https://github.com/connect-foundation/2019-01/wiki/Sprint-Planning---Week1)
