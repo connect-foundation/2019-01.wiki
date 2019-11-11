@@ -42,6 +42,13 @@
     - fix: 버그 수정
     - rename: 변수명, 파일명 변경
     - chore: 기타 잡다한 수정 및 추가, 삭제
+- 예시
+    -
+    ``` 
+    feat: login
+
+    유저가 원하는 닉네임을 지정할 수 있게하고 후에 랭킹, 유료 캐릭터 등 추가적인 기능을 위해 추가한다.
+    ```
 
 ## issue / todo
 - product backlog에서 task를 도출해 Sprint backlog로 작성한다.
