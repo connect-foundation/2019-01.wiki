@@ -47,3 +47,9 @@
 - product backlog에서 task를 도출해 Sprint backlog로 작성한다.
     - task를 도출할 때 planning poker를 이용한다.
 - issue는 Sprint backlog를 토대로 작성한다. 등록은 스프린트(한 주) 단위로 한다.
+
+
+## Pull Request 컨벤션
+-  제목 : [브랜치이름] task 번호 / assignee 이름
+    -  예시 : [feature/login] 12-1, 2, 3 / 서보현
+-  본문 : 구현에 대한 요약 / 피드백 요청사항 등..
