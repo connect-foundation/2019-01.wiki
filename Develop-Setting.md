@@ -14,6 +14,8 @@
 ### 개발 환경
 - 개발 언어
     - javascript
+- node version
+    - node.js v10.16
 - 소켓 통신
     - socket.io
 - 프론트엔드
