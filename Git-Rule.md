@@ -62,6 +62,6 @@
 
 
 ## Pull Request 컨벤션
--  제목 : [브랜치이름] task 번호 / assignee 이름
-    -  예시 : [feature/login] 12-1, 2, 3 / 서보현
+-  제목 : [브랜치이름] task 번호
+    -  예시 : [feature/login] 12-1, 2, 3
 -  본문 : 구현에 대한 요약 / 피드백 요청사항 등..
