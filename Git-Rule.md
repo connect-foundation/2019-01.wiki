@@ -10,13 +10,13 @@
     - 기능 브랜치
     - 시작 브랜치: `develop`
     - 병합 브랜치: `develop`
-    - 이름 규칙: `feature-{기능 이름}`
+    - 이름 규칙: `feature/{기능 이름}`
     - 기능이 완성되었을 때, `develop` 브랜치로 병합 후 해당 `feature` 브랜치 삭제
 - `hotfix`
     - 긴급수정 브랜치
     - 시작 브랜치: `master`
     - 병합 브랜치: `master`, `develop`
-    - 이름 규칙: `hotfix-{적절한 이름}`
+    - 이름 규칙: `hotfix/{적절한 이름}`
     - 버그 해결되었을 때, 두 브랜치로 병합 후 해당 `hotfix` 브랜치 삭제
 
 - 참고: https://gist.github.com/ihoneymon/a28138ee5309c73e94f9
