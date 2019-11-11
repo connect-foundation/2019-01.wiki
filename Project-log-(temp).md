@@ -21,6 +21,7 @@
 ### 참고
 -  https://github.com/socketio/chat-example/blob/master/index.html
 -  https://socket.io/get-started/chat/
+-  https://poiemaweb.com/nodejs-socketio
 
 ## CI / CD
 ### 정리중
