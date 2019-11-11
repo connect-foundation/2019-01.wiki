@@ -13,7 +13,7 @@
 ## 배경 타일셋
 ### 참고
 -  [school]https://www.deviantart.com/alilali/art/School-B-tileset-RPGmaker-MV-736690294
-  -  미끄럼틀, 철봉
+    -  미끄럼틀, 철봉
 
 ## CI / CD
 ### 정리중
