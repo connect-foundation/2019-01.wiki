@@ -14,6 +14,8 @@
 ### 참고
 -  [school]https://www.deviantart.com/alilali/art/School-B-tileset-RPGmaker-MV-736690294
     -  미끄럼틀, 철봉
+-  https://avangs.info/kin/1725399
+  -  골대, 흙바닥인데 tileset이 아니라 참고 이미지에서 발견
 
 ## socket.io 채팅 실습
 ### 참고
