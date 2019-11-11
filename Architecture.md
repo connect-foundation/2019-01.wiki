@@ -1,0 +1,14 @@
+## DB 설계
+- User
+   - github_id (varchar)
+   - nickname (varchar)
+   - is_admin (boolean)
+- Quiz
+   - category (varchar)
+   - level (int)
+   - question (varchar)
+   - answer (boolean)
+- Nickname_adj
+   - adj (varchar)
+- Nickname_noun
+   - noun (varchar)
