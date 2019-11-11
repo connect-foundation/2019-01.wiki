@@ -15,6 +15,11 @@
 -  [school]https://www.deviantart.com/alilali/art/School-B-tileset-RPGmaker-MV-736690294
     -  미끄럼틀, 철봉
 
+## socket.io 채팅 실습
+### 참고
+-  https://github.com/socketio/chat-example/blob/master/index.html
+-  https://socket.io/get-started/chat/
+
 ## CI / CD
 ### 정리중
 -  https://hackmd.io/x_h9yX1MRf2DNsiY6j5nug
