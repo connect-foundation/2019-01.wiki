@@ -34,15 +34,17 @@
 
 ### 데모 시나리오
 - 테스트 목적과 상황
-    - 모든 팀원들이 동일한 환경 세팅 완료 후 코딩 가능, commit 가능, commit push 후 travis에서 CI / CD
-    - 메인 페이지 시연
+    - 모든 팀원들이 동일한 환경에서 코딩을 할 수 있다.
+    - 기능 완성 후 commit push 등을 했을 때 CI / CD 가 된다.
+    - url을 통해 방에 접속한다.
+    - 접속한 방에 게임이 진행되는 field와 캐릭터가 나타나고, 방향키를 눌러 캐릭터를 움직인다.
 - 시나리오 진행에 필요한 값
 - 시나리오를 진행하는데 필요한 조건
-    - 메인 페이지
     - .travis.yml
-    - eslint, prettier, 객체 설계, 서버 아키텍쳐, 등 0순위 중요도로 선정한 개발 환경 세팅들
+    - 그 외 eslint, prettier, 객체 설계, 서버 아키텍쳐, 브랜치 등 0순위 중요도로 선정한 개발 환경 세팅들
+    - 방 prototype 페이지
+    - 캔버스를 통해 게임 field와 캐릭터를 그리고 명령을 받을 수 있어야함
 - 시나리오를 완료했을 때 보장해야 하는 결과
-    - commit, push, CI, CD
 
 ### Week1 기능 목록
 https://docs.google.com/spreadsheets/d/1r4wMGZX9g4RyjFWHaCgCBnsX2SyATt38AsHCEZena40/edit?usp=sharing
