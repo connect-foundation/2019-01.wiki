@@ -47,6 +47,10 @@
     feat: login
 
     유저가 원하는 닉네임을 지정할 수 있게하고 후에 랭킹, 유료 캐릭터 등 추가적인 기능을 위해 추가한다.
+    --- 혹은
+    move(directory): util directory to javascripts directory
+
+    유틸 폴더를 javascripts 폴더로 하위 이동
     ```
 
 ## issue / todo
