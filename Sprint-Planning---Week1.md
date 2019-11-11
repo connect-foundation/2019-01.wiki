@@ -1,2 +1,2 @@
 - [계획 회의록](https://github.com/connect-foundation/2019-01/wiki/Sprint-Planning-Week2---%ED%9A%8C%EC%9D%98%EB%A1%9D)
-- [Week1 백로그](https://docs.google.com/spreadsheets/d/1r4wMGZX9g4RyjFWHaCgCBnsX2SyATt38AsHCEZena40/edit?usp=sharing)
+- [Week2 백로그](https://docs.google.com/spreadsheets/d/1r4wMGZX9g4RyjFWHaCgCBnsX2SyATt38AsHCEZena40/edit?usp=sharing)
