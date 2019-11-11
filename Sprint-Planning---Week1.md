@@ -1,0 +1,2 @@
+- [계획 회의록](https://hackmd.io/@qanrocCnQKa38X_Cl4zcMQ/HyCTP48iB)
+- [Week1 백로그](https://docs.google.com/spreadsheets/d/1r4wMGZX9g4RyjFWHaCgCBnsX2SyATt38AsHCEZena40/edit?usp=sharing)
