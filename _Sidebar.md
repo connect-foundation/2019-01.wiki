@@ -7,4 +7,5 @@
     - [Project Log](https://github.com/connect-foundation/2019-01/wiki/Project-log-(temp))
 - [Scrum](https://github.com/connect-foundation/2019-01/wiki/Scrum)
     - [Week1](https://github.com/connect-foundation/2019-01/wiki/week1-scrum)
+    - [Week2](https://github.com/connect-foundation/2019-01/wiki/week2-scrum)
 - [Feature List](https://github.com/connect-foundation/2019-01/wiki/Feature-List-(1st))
