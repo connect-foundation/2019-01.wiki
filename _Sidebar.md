@@ -9,5 +9,5 @@
     - [Week1](https://github.com/connect-foundation/2019-01/wiki/week1-scrum)
     - [Week2](https://github.com/connect-foundation/2019-01/wiki/week2-scrum)
 - [Sprint Planning](https://github.com/connect-foundation/2019-01/wiki/Sprint-Planning)
-    - [Week1]()
+    - [Week1](https://github.com/connect-foundation/2019-01/wiki/Sprint-Planning---Week1)
 - [Feature List](https://github.com/connect-foundation/2019-01/wiki/Feature-List-(1st))
