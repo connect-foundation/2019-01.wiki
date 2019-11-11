@@ -34,14 +34,15 @@
 
 ### 데모 시나리오
 - 테스트 목적과 상황
-    - 환경 세팅 완료 후 코딩 가능, commit 가능, commit push 후 travis에서 CI / CD
+    - 모든 팀원들이 동일한 환경 세팅 완료 후 코딩 가능, commit 가능, commit push 후 travis에서 CI / CD
     - 메인 페이지 시연
 - 시나리오 진행에 필요한 값
-    - 
 - 시나리오를 진행하는데 필요한 조건
-    - 
+    - 메인 페이지
+    - .travis.yml
+    - eslint, prettier, 객체 설계, 서버 아키텍쳐, 등 0순위 중요도로 선정한 개발 환경 세팅들
 - 시나리오를 완료했을 때 보장해야 하는 결과
-    - 
+    - commit, push, CI, CD
 
 ### Week1 기능 목록
 https://docs.google.com/spreadsheets/d/1r4wMGZX9g4RyjFWHaCgCBnsX2SyATt38AsHCEZena40/edit?usp=sharing
