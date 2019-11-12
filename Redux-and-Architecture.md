@@ -31,7 +31,7 @@
 ├── public
 └── src
     ├── component
- 	  ├── action
+    ├── action
     ├── reducer
     └── store
 ```
