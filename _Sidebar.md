@@ -18,3 +18,5 @@
 - [Feature List](https://github.com/connect-foundation/2019-01/wiki/Feature-List-(1st))
 
 - [Architecture](https://github.com/connect-foundation/2019-01/wiki/Architecture)
+
+- [Develop Log]()
