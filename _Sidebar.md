@@ -20,5 +20,7 @@
 - [Architecture](https://github.com/connect-foundation/2019-01/wiki/Architecture)
     - [DB Architecture](https://github.com/connect-foundation/2019-01/wiki/DB-Architecture)
     - [Directory Architecture](https://github.com/connect-foundation/2019-01/wiki/Directory-Architecture)
+    - [Routing & Protocol](https://github.com/connect-foundation/2019-01/wiki/Routing-&-Protocol)
+
 - [Develop Log](https://github.com/connect-foundation/2019-01/wiki/Develop-Log)
     - [Redux](https://github.com/connect-foundation/2019-01/wiki/Redux-and-Architecture)
