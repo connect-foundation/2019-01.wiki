@@ -44,6 +44,6 @@
 	* 리듀서는 액션 메서드에서 변경한 상태를 받아 기존의 상태를 새로운 상태로 변경하는 일을 한다. 
 4. *store 폴더*
 	* store폴더에는 *index.js* 파일 하나만 있으며, 주로 미들웨어를 설정하는 일을 한다. 
-* ducks 구조: [GitHub - erikras/ducks-modular-redux: A proposal for bundling reducers, action types and actions when using Redux](https://github.com/erikras/ducks-modular-redux) 
+* [ducks 구조](https://github.com/erikras/ducks-modular-redux) 
 
 참고 링크: [Redux로의 카툰 안내서 - bestalign’s dev blog](http://bestalign.github.io/2015/10/26/cartoon-intro-to-redux/)
