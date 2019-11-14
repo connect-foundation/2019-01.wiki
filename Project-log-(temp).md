@@ -22,9 +22,3 @@
 -  https://github.com/socketio/chat-example/blob/master/index.html
 -  https://socket.io/get-started/chat/
 -  https://poiemaweb.com/nodejs-socketio
-
-## CI / CD
-### 정리중
-  - [CI/CD 리서치](https://github.com/connect-foundation/2019-01/wiki/CI---CD-%EB%A6%AC%EC%84%9C%EC%B9%98)
-  - [travis CI](https://github.com/connect-foundation/2019-01/wiki/Travis-CI-%EB%A6%AC%EC%84%9C%EC%B9%98-%EB%B0%8F-%EC%A0%95%EB%A6%AC)
-  - [docker](https://github.com/connect-foundation/2019-01/wiki/docker-%EB%A6%AC%EC%84%9C%EC%B9%98-%EB%B0%8F-%EC%A0%95%EB%A6%AC)
