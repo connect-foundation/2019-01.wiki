@@ -1,4 +1,3 @@
-# Socket.io 알아보기
 ### 1. WebSocket이란?
  - [WebSocket](https://www.websocket.org/aboutwebsocket.html) 은 사용자의 브라우저와 서버 사이의 동적인 양방향 연결 채널을 구성하는 HTML5 프로토콜이다.
 
@@ -31,4 +30,4 @@ socket.on('chat', (data) => {
       console.log(data);
 });
 ```
-- 위의 코드처럼 socket을 연결하고 emit을 하면 server에 data를 보내고 on하면 event_name별로 받을 수 있다. 
+1. 위의 코드처럼 socket을 연결하고 emit을 하면 server에 data를 보내고 on하면 event_name별로 받을 수 있다. 
