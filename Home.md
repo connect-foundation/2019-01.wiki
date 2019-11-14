@@ -16,7 +16,7 @@
 
 # 프로젝트 소개
 ### 서비스 이름
-Developer, 말해 yes or no
+Boolean Avengers. for Developer
 
 ### 서비스 설명
 개발자가 풀 수 있는 ox 퀴즈 토너먼트를 여러 유저들이 동시에 참여할 수 있는 웹 시리어스 게임
