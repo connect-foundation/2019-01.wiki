@@ -23,3 +23,4 @@
     - [CI/CD](https://github.com/connect-foundation/2019-01/wiki/CI-CD)
     - [Docker](https://github.com/connect-foundation/2019-01/wiki/Docker)
     - [Nginx](https://github.com/connect-foundation/2019-01/wiki/Nginx)
+- [Tech Forum](https://github.com/connect-foundation/2019-01/wiki/Tech-Forum)
