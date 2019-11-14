@@ -7,6 +7,7 @@
    - category (varchar)
    - level (int)
    - question (varchar)
+   - comment (varchar)
    - answer (boolean)
 - Nickname_adj
    - adj (varchar)
