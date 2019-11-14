@@ -12,10 +12,10 @@
 
 ### socket으로 통신하기
 #### server
-	1. io.emit(‘event_name’, msg) : 접속된 모든 클라이언트에게 메시지를 전송한다.
-	2. socket.emit(‘event_name’, msg) : 메시지를 전송한 클라이언트에게만 메시지를 전송한다.
-	3. socket.broadcast.emit(‘event_name’, msg) : 메시지를 전송한 클라이언트를 제외한 모든 클라이언트에게 메시지를 전송한다.
-	4. io.to(id).emit(‘event_name’, data) : 특정 클라이언트에게만 메시지를 전송한다.
+  1. io.emit(‘event_name’, msg) : 접속된 모든 클라이언트에게 메시지를 전송한다.
+  2. socket.emit(‘event_name’, msg) : 메시지를 전송한 클라이언트에게만 메시지를 전송한다.
+  3. socket.broadcast.emit(‘event_name’, msg) : 메시지를 전송한 클라이언트를 제외한 모든 클라이언트에게 메시지를 전송한다.
+  4. io.to(id).emit(‘event_name’, data) : 특정 클라이언트에게만 메시지를 전송한다.
 
 #### client 
 ```
@@ -31,4 +31,4 @@ socket.on('chat', (data) => {
       console.log(data);
 });
 ```
-* 위의 코드처럼 socket을 연결하고 emit을 하면 server에 data를 보내고 on하면 event_name별로 받을 수 있다. 
+- 위의 코드처럼 socket을 연결하고 emit을 하면 server에 data를 보내고 on하면 event_name별로 받을 수 있다. 
