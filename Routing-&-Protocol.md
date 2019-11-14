@@ -24,17 +24,15 @@
 ### Emit(= 서버로 보내는 것)
 event name | string | note
 -----------|:------:|-----:
-join lobby | - | 로비 이동 시 로그인 된 유저 여부 확인햐기 위해
-logout | - |
-create room | { room name } |
-get room list | - |
+join lobby | - | 로비 최초 이동 시 전달. 로그인 된 유저 여부 확인 + 방 목록 제공 요청
+logout | - | 로그아웃 버튼 클릭 시. 소켓 연결 끊고 로그인 페이지로 이동
+create room | { room name } | 방 생성하기 버튼 클릭 시
 
 ### On(= 서버에게 받는 것)
 event name | callback | note
 -----------|:------:|:------:
-join lobby | 로그인된 여부 확인 | 요청 사용자에게만 전달
+join lobby | 로그인된 여부 확인 + 모든 방 목록 화면에 출력 | 요청 사용자에게만 전달
 create room | 생성된 방으로 자동 입장 | 요청 사용자에게만 전달
-get room list | 모든 방 목록 화면에 출력 | 요청 사용자에게만 전달
 added room | 방 목록에 신규 방 추가 |
 change room info | 특정 방의 상태 정보를 변경 | 
 
