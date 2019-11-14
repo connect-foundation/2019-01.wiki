@@ -25,6 +25,6 @@
 
 - [Develop Log](https://github.com/connect-foundation/2019-01/wiki/Develop-Log)
     - [Redux](https://github.com/connect-foundation/2019-01/wiki/Redux-and-Architecture)
-    - [CI/CD](https://github.com/connect-foundation/2019-01/wiki/CI-CD-%ED%95%A9%EB%B3%B8)
+    - [CI/CD](https://github.com/connect-foundation/2019-01/wiki/CI-CD)
     - [docker](https://github.com/connect-foundation/2019-01/wiki/docker-%EB%A6%AC%EC%84%9C%EC%B9%98-%EB%B0%8F-%EC%A0%95%EB%A6%AC)
     - [nginx](https://github.com/connect-foundation/2019-01/wiki/nginx-%EB%A6%AC%EC%84%9C%EC%B9%98-%EB%B0%8F-%EC%A0%95%EB%A6%AC)
