@@ -24,6 +24,8 @@
     - [Object Architecture](https://github.com/connect-foundation/2019-01/wiki/Object-Architecture)
 
 - [Develop Log](https://github.com/connect-foundation/2019-01/wiki/Develop-Log)
+    - [Image reference](https://github.com/connect-foundation/2019-01/wiki/Image-reference)
+    - [Socket.io](https://github.com/connect-foundation/2019-01/wiki/Socket.io)
     - [Redux](https://github.com/connect-foundation/2019-01/wiki/Redux-and-Architecture)
     - [CI/CD](https://github.com/connect-foundation/2019-01/wiki/CI-CD)
     - [docker](https://github.com/connect-foundation/2019-01/wiki/docker-%EB%A6%AC%EC%84%9C%EC%B9%98-%EB%B0%8F-%EC%A0%95%EB%A6%AC)
