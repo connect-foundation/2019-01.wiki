@@ -1,7 +1,7 @@
 # docker
 ## 개념 공부 및 실습 (Play with docker 서비스)
 -  링크 :  https://training.play-with-docker.com/
-    -  이 중 for Developer 실습으로 공부
+    -  이 중 for Developer 실습으로 공부 하려 했으나 못함
 
 ## nCloud에 docker 설치
 -  https://docs.docker.com/install/linux/docker-ce/ubuntu
