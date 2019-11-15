@@ -1,7 +1,4 @@
 # docker
-## docker를 이용해 nCloud 서버에 mysql 서버 실행하기
--  lucas에 올라와있던 Mysql 설정등도 자동으로 적용하도록 Dockerfile을 만들어주면 좋을 것 같다.
-
 ## 개념 공부 및 실습 (Play with docker 서비스)
 -  링크 :  https://training.play-with-docker.com/
     -  이 중 for Developer 실습으로 공부
@@ -30,8 +27,10 @@
     -  https://mherman.org/blog/dockerizing-a-react-app/
     -  https://medium.com/@shakyShane/lets-talk-about-docker-artifacts-27454560384f
 
-### 해결해야할 것들
+## 해결해야할 것들
   - volume 설정이 아쉽다. 정확하게 알아야함
+  - docker를 이용해 nCloud 서버에 mysql 서버 실행하기
+    - lucas에 올라와있던 Mysql 설정등도 자동으로 적용하도록 Dockerfile을 만들어주면 좋을 것 같다.
 
 ## 기타
 -  `docker ps` 에서 `ps`? : `process status`의 약자. displays currently-running processes
