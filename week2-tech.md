@@ -1,6 +1,5 @@
-# 2주차 기술 공유
 ## react와 canvas
-**작성자:** 함형규, 조영도
+**작성자:** 함형규
 
 #### 하려고 했던 것
 react 컴포넌트에서 canvas 태그를 이용해서 커다란 필드를 하나 만들고, 그 위에 캐릭터들을 보여줄 수 있게 하자!
@@ -21,7 +20,7 @@ ref의 사용법에는 여러가지가 있는데, DOM 요소 혹은 클래스 �
 
 #### 두번째 산
 - cavas 태그에 width/height를 css로 적용하고, drawImage로 캐릭터를 표시하자 캐릭터가 의도했던 사이즈와 전혀 다르게 표시되는 문제가 생겼다.
-![](https://i.imgur.com/ejy0roG.jpg)
+![](https://i.imgur.com/hqRJNOF.jpg)
 ...?
 
 - *html 속성으로 해결*
@@ -30,7 +29,7 @@ css로 캔버스의 너비와 높이를 조정하면, 실제 캔버스가 늘어
 대신 이전 HTML 너비 및 높이 속성을 사용하면 된다.
 ```
 ![](https://i.imgur.com/FplySjd.png)
-![](https://i.imgur.com/JlAMqgw.jpg)
+![](https://i.imgur.com/p8C6Zvt.jpg)
 비율이 맞게 조정되었다.
 
 #### 세번째 산
