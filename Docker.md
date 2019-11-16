@@ -3,7 +3,7 @@
 -  https://training.play-with-docker.com/
     -  이 중 for Developer 실습으로 공부 하려 했으나 못함
 -  https://subicura.com/2017/01/19/docker-guide-for-beginners-1.html
-    -  
+    -  참고 블로그 (한글)
 
 ## nCloud에 docker 설치
 -  https://docs.docker.com/install/linux/docker-ce/ubuntu
