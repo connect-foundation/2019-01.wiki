@@ -8,6 +8,7 @@
 - [Scrum](https://github.com/connect-foundation/2019-01/wiki/Scrum)
     - [Week1](https://github.com/connect-foundation/2019-01/wiki/week1-scrum)
     - [Week2](https://github.com/connect-foundation/2019-01/wiki/week2-scrum)
+    - [Week3](https://github.com/connect-foundation/2019-01/wiki/week3-scrum)
 - [Team Review](https://github.com/connect-foundation/2019-01/wiki/Team-Review)
 - [Sprint Planning](https://github.com/connect-foundation/2019-01/wiki/Sprint-Planning)
     - [Week2](https://github.com/connect-foundation/2019-01/wiki/Sprint-Planning---Week1)
