@@ -1,1 +1,1 @@
-f
+-  [day1](https://github.com/connect-foundation/2019-01/wiki/scrum-week3-day1)
