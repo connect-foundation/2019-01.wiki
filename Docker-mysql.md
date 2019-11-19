@@ -77,3 +77,52 @@ ERROR 1045 (28000): Access denied for user 'root'@'localhost' (using password: Y
 
 -> 해결법 : docker-compose 에서 volume을 설정해서 였었음. Docker-compose up --build -V 로 새로운 volume 할당하는 식으로 했더니 문제 없이 됐다.
 -> `-V` : -V, —renew-anon-volumes  | Recreate anonymous volumes instead of retrieving data from the previous containers.
+
+4. 클라이언트 측에서 한글 깨짐 문제
+
+- 임의의 configuration 파일을 만들어줬다.
+```utf8.cnf
+[client]
+default-character-set = utf8
+
+[mysqld]
+init_connect = SET collation_connection = utf8_general_ci
+init_connect = SET NAMES utf8
+character-set-server = utf8
+collation-server = utf8_general_ci
+skip-character-set-client-handshake
+
+[mysqldump]
+default-character-set = utf8
+
+[mysql]
+default-character-set = utf8
+```
+
+- mysql Dockerfile에서 해당 cnf파일을 이용하도록 함
+```dockerfile
+FROM mysql
+
+ENV MYSQL_ROOT_PASSWORD password
+ENV MYSQL_USER user
+ENV MYSQL_PASSWORD password
+ENV MYSQL_DATABASE db
+
+COPY ./utf8.cnf /etc/mysql/conf.d/
+COPY ./initdb.sql /docker-entrypoint-initdb.d/
+```
+
+- `skip-character-set-client-handshake`를 cnf파일에 넣어주기 전에는 제대로 작동하지 않았으나, 넣어준 뒤 한글 깨짐 문제가 해결됐음
+
+- `show variables like ‘character%’;`
+	- mysql에서 위 스크립트를 입력해서 언어 설정을 확인할 수 있다.
+
+- mysql-docker build시 아래와 같은 옵션을 넣어주면 가능하다는 답이 많았으나 잘 작동하지 않았다.
+	- `—character-set-server=utf8mb4 —collation-server=utf8mb4_unicode_ci`
+
+
+- 참고
+	- [utf 8 - How to setup mysql with utf-8 using docker compose? - Stack Overflow](https://stackoverflow.com/questions/46004648/how-to-setup-mysql-with-utf-8-using-docker-compose)
+	- [Docker Hub](https://hub.docker.com/_/mysql/)
+	- [How to change the default character set of mysql using docker-compose? - Stack Overflow](https://stackoverflow.com/questions/45729326/how-to-change-the-default-character-set-of-mysql-using-docker-compose/50529359)
+	- [Docker Mysql 인코딩 해결 - beanbroker blog](https://beanbroker.github.io/2019/07/07/docekr_encode/)
