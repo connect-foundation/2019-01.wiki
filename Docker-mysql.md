@@ -1,15 +1,15 @@
 # mysql
 ### 목표
 1. [x] docker 에서 mysql 이 실행되도록 하기
-2. [ ] (필요하다면) 네트워크 설정
-3. [ ] 초기 데이터 삽입 (shell script일수도 있고, 어떤 식이 될지는 아직 모름)
+2. [x] (필요하다면) 네트워크 설정
+3. [x] 초기 데이터 삽입 (shell script일수도 있고, 어떤 식이 될지는 아직 모름)
 4. [x] Password 정해야 하고 (code-avengers26)
 5. [ ] Password를 환경변수로 빼는 방법을 찾아야 한다.
 6. [ ] ncloud에 docker-mysql이 실행되고 있을 때, 외부에서 접속이 가능한지?
 7. [ ] 초기 데이터를 volume에 넣어줄 것인지? script로 매번 넣어줄 것인지?
 8. [x] Db 생성, table 생성 등을 어떻게 해줄 것인지?
 9. [x] 유저 생성 - drstrange
-10. [x] Database 이름 정하기 - avengers
+10. [x] Database 이름 정하기 - BooleanAvengers
 
 ### 기타 목표
 1. [ ] mysql 에서 기본 설치 되고 33060 포트로 열리는 X plugin 이 뭔지 확인하기
