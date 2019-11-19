@@ -24,6 +24,7 @@
 ## commit 컨벤션
 - why에 집중한다.
 - 머리말(Type)과 파일명 등은 영어, 제목과 본문은 한글을 사용한다.
+  - 머리말의 마지막에 관련된 issue 번호를 입력한다.
 - 본문은 항상 작성하는 것을 지향한다.
 - [angular commit convention](https://github.com/angular/angular/blob/22b96b9/CONTRIBUTING.md#type)을 기본으로 따르기로 한다.
 - commitlint 를 사용해서 커밋검사를 한다.
@@ -53,6 +54,11 @@
     move(directory): 유틸 폴더를 javascripts 폴더로 이동
 
     유틸 폴더를 javascripts 폴더로 하위 이동
+
+    --- 혹은
+    build: travis option 변경(#48)
+
+    travis branch에 따른 행동 변경
     ```
 
 ## issue / todo
