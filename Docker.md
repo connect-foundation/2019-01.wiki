@@ -29,6 +29,9 @@
     -  https://mherman.org/blog/dockerizing-a-react-app/
     -  https://medium.com/@shakyShane/lets-talk-about-docker-artifacts-27454560384f
 
+## docker-mysql
+-  https://github.com/connect-foundation/2019-01/wiki/Docker-mysql
+
 ## 해결해야할 것들
   - volume 설정이 아쉽다. 정확하게 알아야함
   - docker를 이용해 nCloud 서버에 mysql 서버 실행하기
