@@ -13,3 +13,8 @@
    - adj (varchar)
 - Nickname_noun
    - noun (varchar)
+- Image
+   - url (varchar)
+   - category (varchar) (ex. character, dashboard, field, background ...)
+   - name (varchar) (ex. spiderman-main, field ...)
+   - id (int) (auto increment)
