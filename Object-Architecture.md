@@ -125,6 +125,8 @@ component
 	- chatLog
 		- nickname
 		- message
+        - quizs
+        - currentRound
 	- 하는 일: 플레이어의 정보를 이용해서 컨트롤러에게 자신의 정보를 제공, 플레이어 관리, 로비에게 룸 정보를 제공
 - player
 	- socketId
