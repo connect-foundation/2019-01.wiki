@@ -1,1 +1,3 @@
-- [Week 1](https://github.com/connect-foundation/2019-01/wiki/Sprint-Planning---Week1)
+- [Planning Poker](https://play.planningpoker.com/play/game/T90zcCEPKzciw3aDGF11PXRL2kWJSodk)
+- [Week2](https://github.com/connect-foundation/2019-01/wiki/Sprint-Planning---Week1)
+- [Week3](https://github.com/connect-foundation/2019-01/wiki/Week3-:-Sprint-planning)
