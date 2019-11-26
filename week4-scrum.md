@@ -1,1 +1,2 @@
 -  [day1](https://github.com/connect-foundation/2019-01/wiki/scrum_week4_day1)
+-  [day2](https://github.com/connect-foundation/2019-01/wiki/scrum-week4-day2)
