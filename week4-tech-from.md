@@ -1,4 +1,5 @@
-# 기술공유 - (희선, 보현)
+# 4주차 기술 공유
+### 작성자 : 김희선, 서보현
 ## testing
 ### socket.io test
 - 필요한 이유: 현 상황에서 api도 없고 앞으로도 거의 안생길것. socket을 테스트하지 않으면 테스트할만한 코드가 없다.
@@ -86,6 +87,7 @@
 
 
 ## JSdoc 사용과 자동 문서화
+- 결과 : [문서화 페이지](https://code-avengers-api-docs.netlify.com/)
 ### [JSDoc이란?](https://jsdoc.app/)
 - JSDoc은 Javascript를 위한 API 문서 생성기이다. 소스코드에 직접 문서화 주석을 작성하고, JSDoc에서 이를 탐색해 HTML 문서를 제공한다.
 
@@ -148,5 +150,3 @@
 - 프로젝트가 커질수록 이런 방식은 유용할 것 같다. 그리고 현재 프로젝트에서 메소드들은 많지만, 받는 인자등은 그렇게까지 복잡하지 않아서 JSDoc을 최대 활용하고 있지는 않은 것 같다.
 
 - 단, TypeScript를 사용한다면 type check를 하기 위해서 JSDoc을 사용하는 일은 없지 않을까 생각한다.
-
-- 결과 : [문서화 페이지](https://code-avengers-api-docs.netlify.com/)
