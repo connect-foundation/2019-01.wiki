@@ -16,6 +16,7 @@
     - [Week2](https://github.com/connect-foundation/2019-01/wiki/Sprint-Planning---Week2)
     - [Week3](https://github.com/connect-foundation/2019-01/wiki/Week3-:-Sprint-planning)
     - [Week4](https://github.com/connect-foundation/2019-01/wiki/sprint-planning-week4)
+    - [Week5](https://github.com/connect-foundation/2019-01/wiki/sprint-planning-week5)
 - [Feature List](https://github.com/connect-foundation/2019-01/wiki/Feature-List-(1st))
 - [Architecture](https://github.com/connect-foundation/2019-01/wiki/Architecture)
     - [DB Architecture](https://github.com/connect-foundation/2019-01/wiki/DB-Architecture)
