@@ -1,4 +1,5 @@
 # 5주차 스프린트 계획 회의
+- [week5 task list](https://docs.google.com/spreadsheets/d/1o2Im6CH2nLhrsc2N-sQG3SINGgVSc6GS26-Kp9irPU4/edit?usp=sharing)
 ### 이번주 목표
 - 버그 잡기
     - 실시간 움직임 버그
@@ -15,7 +16,6 @@
 - planning poker로 task 예상 소모 시간 도출
 - 각 팀원에게 task를 할당
 - 기존 백로그에는 없었지만, 새로 생긴 task들 추가
-- [week5 task list](https://docs.google.com/spreadsheets/d/1o2Im6CH2nLhrsc2N-sQG3SINGgVSc6GS26-Kp9irPU4/edit?usp=sharing)
 - 지난 주 개발 진행하면서 필요없어진 task는 삭제하거나 다른 task로 변경함.
     - 삭제: 사용자 닉네임 수정
     - 변경: 닉네임 table에 대한 CRUD
