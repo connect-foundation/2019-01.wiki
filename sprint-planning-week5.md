@@ -1,5 +1,5 @@
 # 5주차 스프린트 계획 회의
-- [week5 task list](https://docs.google.com/spreadsheets/d/1o2Im6CH2nLhrsc2N-sQG3SINGgVSc6GS26-Kp9irPU4/edit?usp=sharing)
+- [week5 task list](https://docs.google.com/spreadsheets/d/1MooLbY4fUWnURO8krfUZ0vWC86Mn2cm12hl-RL50D2M/edit?usp=sharing)
 ### 이번주 목표
 - 버그 잡기
     - 실시간 움직임 버그
