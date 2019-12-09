@@ -25,6 +25,7 @@
     - [Directory Architecture](https://github.com/connect-foundation/2019-01/wiki/Directory-Architecture)
     - [Routing & Protocol](https://github.com/connect-foundation/2019-01/wiki/Routing-&-Protocol)
     - [Object Architecture](https://github.com/connect-foundation/2019-01/wiki/Object-Architecture)
+    - [Admin-API](https://github.com/connect-foundation/2019-01/wiki/Admin--API)
 - [Develop Log](https://github.com/connect-foundation/2019-01/wiki/Develop-Log)
     - [Image reference](https://github.com/connect-foundation/2019-01/wiki/Image-reference)
     - [Socket.io](https://github.com/connect-foundation/2019-01/wiki/Socket.io)
