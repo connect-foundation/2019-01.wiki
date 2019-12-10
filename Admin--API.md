@@ -69,19 +69,19 @@
 - REQ: GET (/api)/admin/quiz/list
 - RES: { result, quizList }
 
-### 형용사 추가
+### 퀴즈 추가
 - REQ: POST (/api)/admin/quiz
     - body: { category, level, question, comment, answer }
 - RES: { result }
 
-### 형용사 수정
+### 퀴즈 수정
 - REQ: GET (/api)/admin/quiz
     - body: { id, action, value }
     - 여기서 action: `category` || `level` || `question` || `comment` || `answer`
     - 여기서 value: 각 action에 해당하는 새로운 값
 - RES: { result }
 
-### 형용사 삭제
+### 퀴즈 삭제
 - REQ: GET (/api)/admin/quiz
     - body: { id }
 - RES: { result }
