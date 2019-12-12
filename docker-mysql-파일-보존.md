@@ -1,6 +1,6 @@
 # docker-mysql 데이터 보존
 ## data가 저장되는 장소는?
-[image:882BED6F-D321-49D9-883C-4F3EB4EB4B21-65508-00014DDA68321476/스크린샷 2019-12-11 오후 11.15.00.png]
+![스크린샷 2019-12-11 오후 11.15.00.png](https://i.imgur.com/PPhJWlO.png)
 
 ## 어디에 저장하면 좋을까?
 - `/my/own/datadir:/var/lib/mysql`
