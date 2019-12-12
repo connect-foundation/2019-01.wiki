@@ -31,6 +31,8 @@
 
 ## docker-mysql
 -  https://github.com/connect-foundation/2019-01/wiki/Docker-mysql
+-  https://github.com/connect-foundation/2019-01/wiki/docker-mysql-persistent-data
+    -  docker-mysql의 데이터 보존
 
 ## 해결해야할 것들
   - volume 설정이 아쉽다. 정확하게 알아야함
