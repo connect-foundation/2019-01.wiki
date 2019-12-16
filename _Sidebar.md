@@ -11,6 +11,7 @@
     - [Week4](https://github.com/connect-foundation/2019-01/wiki/week4-scrum)
     - [Week5](https://github.com/connect-foundation/2019-01/wiki/week5-scrum)
     - [Week6](https://github.com/connect-foundation/2019-01/wiki/scrum-week6)
+    - [Week7](https://github.com/connect-foundation/2019-01/wiki/scrum-week7)
 - [Team Review](https://github.com/connect-foundation/2019-01/wiki/Team-Review)
 - [Sprint Planning](https://github.com/connect-foundation/2019-01/wiki/Sprint-Planning)
     - [Planning Poker](https://play.planningpoker.com/play/game/T90zcCEPKzciw3aDGF11PXRL2kWJSodk)
