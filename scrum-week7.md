@@ -1,1 +1,1 @@
--  [day1]()
+-  [day1](https://github.com/connect-foundation/2019-01/wiki/scrum-week7-day1)
