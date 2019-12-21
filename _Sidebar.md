@@ -21,6 +21,7 @@
     - [Week5](https://github.com/connect-foundation/2019-01/wiki/sprint-planning-week5)
     - [Week6](https://github.com/connect-foundation/2019-01/wiki/sprint-planning-week6)
 - [Team Review](https://github.com/connect-foundation/2019-01/wiki/Team-Review)
+- [Tech Log](https://github.com/connect-foundation/2019-01/wiki/Project-Tech-Log)
 - [Tech Forum](https://github.com/connect-foundation/2019-01/wiki/Tech-Forum)
 - [Architecture](https://github.com/connect-foundation/2019-01/wiki/Architecture)
     - [DB Architecture](https://github.com/connect-foundation/2019-01/wiki/DB-Architecture)
