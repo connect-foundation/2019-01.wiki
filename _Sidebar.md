@@ -21,6 +21,7 @@
     - [Week5](https://github.com/connect-foundation/2019-01/wiki/sprint-planning-week5)
     - [Week6](https://github.com/connect-foundation/2019-01/wiki/sprint-planning-week6)
 - [Team Review](https://github.com/connect-foundation/2019-01/wiki/Team-Review)
+- [Tech Forum](https://github.com/connect-foundation/2019-01/wiki/Tech-Forum)
 - [Architecture](https://github.com/connect-foundation/2019-01/wiki/Architecture)
     - [DB Architecture](https://github.com/connect-foundation/2019-01/wiki/DB-Architecture)
     - [Directory Architecture](https://github.com/connect-foundation/2019-01/wiki/Directory-Architecture)
@@ -34,4 +35,3 @@
     - [CI/CD](https://github.com/connect-foundation/2019-01/wiki/CI-CD)
     - [Docker](https://github.com/connect-foundation/2019-01/wiki/Docker)
     - [Nginx](https://github.com/connect-foundation/2019-01/wiki/Nginx)
-- [Tech Forum](https://github.com/connect-foundation/2019-01/wiki/Tech-Forum)
