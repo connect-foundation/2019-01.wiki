@@ -1,6 +1,3 @@
----
-tags: team, boostcamp
----
 # week1_day7 데일리 스크럼
 ## 어제 한 일
 ### 형규
