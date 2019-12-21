@@ -8,8 +8,6 @@
 ### 개발 도구
 - develop
     - vs code
-- api document
-    - gitbook
 
 ### 개발 환경
 - 개발 언어
